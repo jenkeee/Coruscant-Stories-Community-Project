@@ -1,0 +1,51 @@
+Coruscant Stories Community Project
+um.vision
+
+Mikhail Volkov
+Programming, KOTOR Level Workbench, the installation engine, Setup,
+the OpenGL runtime, level assembly, script compilation and door MAL03.
+
+Ellina Volkova
+Level geometry, textures, lightmaps, lightsaber models, artwork,
+logos and icons.
+
+Special thanks
+
+Our biggest thanks go to tk102 for updating nwnnsscomp for stoffe.
+We used version 0.03b to compile the scripts for Coruscant Stories in
+KotOR Workbench. Your work still helps us create new adventures for KotOR.
+
+Thank you to Edward T. Smith (Torlack) for the original Neverwinter Nights
+script compiler and to HazardX for adapting it for KotOR.
+
+Thanks
+
+BioWare for Star Wars: Knights of the Old Republic just as it is.
+The Blender team and seedhartha for Blender and KotorBlender.
+Nick Hugi, th3w1zard1 and the PyKotor contributors for their library.
+The Exo 2 Project Authors and Jovanny Lemonad for Exo 2 and Russo One.
+
+Tools
+
+We worked on models in Blender 4.5.4 LTS with KotorBlender 4.0.3. We used
+our own editor, KotOR Workbench, to assemble levels, export resources and
+run the NWScript compiler. Setup uses PyKotor to work with GFF and 2DA.
+We used Codex for programming. We drew some of the artwork by hand and
+used image generation in ChatGPT and tracing for other pieces. We made
+the KOTOR icon for Setup with ChatGPT.
+
+Game resources
+
+We used our earlier work on Yavin and resources from both KotOR games.
+The terminal puzzles are based on the number sequences from Manaan in
+Star Wars: Knights of the Old Republic.
+
+Source of ported content
+Star Wars: Knights of the Old Republic II - The Sith Lords
+
+We adapted Jedi Temple cutscene assets for the three locations on
+Coruscant. We also used the MAL01 door model and texture from the
+DOR_MAL family and door and lock sounds, including a processed version
+of dr_mal01.wav and the sound from dr_metal_lock.wav.
+
+The original game resources belong to their respective rights holders.

@@ -1,0 +1,43 @@
+Coruscant Stories Community Project | Windows
+Native components in Setup.exe (x64) and opengl32.dll (x86)
+
+Microsoft runtime components
+----------------------------
+Setup includes VCRUNTIME140.dll and VCRUNTIME140_1.dll, version
+14.42.34438.0. These files match the CPython 3.12.10 Windows x64
+distribution. The Setup bootloader and the separate game library
+opengl32.dll also contain statically linked Microsoft runtime code.
+
+See the section "Additional Conditions for this Windows binary build"
+in Python.txt. Please review these terms before using or distributing
+the Microsoft components. If you do not agree to the applicable terms,
+do not use or distribute those components.
+
+Use these components as part of the software on Windows. Keep Microsoft's
+copyright, trademark and patent notices intact. Do not use Microsoft
+trademarks in program names or imply that Microsoft produced or endorsed
+the software. Do not include Microsoft code in malicious, deceptive or
+unlawful programs.
+
+Where redistribution is permitted, keep the Microsoft components
+unchanged and distribute them only as part of the software. Require
+distributors and external end users to agree to terms protecting that
+code at least as much as the applicable Microsoft terms require.
+
+These conditions apply only to Microsoft code. They do not change the
+terms for independently licensed code, fonts, artwork or other materials.
+
+CPython 3.12.10 and bundled libraries
+-------------------------------------
+  CPython, libffi and bzip2     Python.txt
+  Expat                         Expat.txt
+  libmpdec                      libmpdec.txt
+  liblzma                       XZ-COPYING.txt
+  zlib                          zlib.txt
+
+OpenSSL 3.0.16 supplies libcrypto-3.dll and libssl-3.dll. See the Apache
+License 2.0 in OpenSSL-LICENSE.txt, the credits in OpenSSL-AUTHORS.txt
+and the additional notices in Python.txt.
+
+The PyKotor extension, bsdiff4 and the modified PyInstaller bootloader
+are covered by the notices in NOTICES.txt and SOURCES.txt.

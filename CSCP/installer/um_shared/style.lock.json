@@ -1,0 +1,15 @@
+{
+  "files": {
+    "Exo2-Italic-Variable.ttf": "bad568cea9ed23d6ae4aea41ad3f7747752952aabdd85d7f01474af392a21b32",
+    "Exo2-Variable.ttf": "205a448676a2586f9c57c25f3d5c58ca8db7e6cf5edf7506783a010c6fe2bfb5",
+    "RussoOne-Regular.ttf": "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df",
+    "UM-Detail.svg": "1158fa76a5de1234c7f102e6cf34886d26e5061d5cde971c87c0e98f016ad3d3",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lock.py": "fa4cea6e6d6ce2c8eb2d2a3d77632f4f267cb7eb83890c8b06486fa0ef0b86a9",
+    "metrics.py": "281ad87ed3a615de46836935d4f4dc14e2d77f20dfb42a9ea2907f0fa5e2b69c",
+    "paint.py": "b2f43e3b275c47a4f667a2b4b3dd85cc2dfe36db2eefea2d2ba13b14c3d22c95",
+    "umblack.webp": "50727dabc8643102d941a061e20d764f47bec993bc4ad7d067d3a948115ecfce"
+  },
+  "style_sha256": "fef1a080b2d55645b6e95b532801f7ae90ed2ff8657ebb7b9f8cc0fbf228edce",
+  "version": "UM-Win32-01"
+}

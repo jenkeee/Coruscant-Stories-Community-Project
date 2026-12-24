@@ -1,0 +1,27 @@
+um.vision | Coruscant Stories Community Project and K1 Resolution Fix
+Permissions for artwork and other assets
+
+To the extent that we hold the relevant rights, um.vision grants permission
+to host our own user interface assets for Setup and K1 Resolution Fix in
+these projects' public GitHub repositories, to fork those repositories and
+to use the assets to build and run the programs, including with compatible
+modified versions of the libraries. These terms do not restrict modification
+of LGPL libraries or reverse engineering to debug those modifications.
+
+You may use models, textures, lightmaps and artwork created by us in other
+free mods. Credit the original project, um.vision and the creator of each
+asset you use in your credits or README.
+
+Obtain prior permission from um.vision before reuploading the entire mod,
+a repackaged version of it or a separate archive of our assets. You do not
+need separate permission to include individual assets created by us in a
+free mod under the terms above.
+
+These permissions cover only our own contributions. Rights to game assets,
+characters, names, trademarks and other third-party works remain with their
+respective owners. These terms do not limit rights granted under the
+licenses for code, libraries and fonts or the rights of hosting platforms
+under their applicable terms.
+
+For permissions, send a private message to jenkeee on Deadly Stream.
+https://deadlystream.com/profile/85106-jenkeee/

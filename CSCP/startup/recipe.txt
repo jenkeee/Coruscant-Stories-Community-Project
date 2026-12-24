@@ -1,0 +1,1 @@
+PyInstaller 6.22.3 Windows x64; CPython 3.12.10; MSVC 14.52.37025; SDK 10.0.26100.0; python waf all; runw.exe

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "pykotor-2.3.12.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/fb/c3/d1bf25775dbfea41e10f500b2462076d154bb9ec18aca7209f8dddccc728/pykotor-2.3.12.tar.gz",
+    "sha256": "6d48ba6c612dc0704517c5a02559a928ffda154a453b7e9a8dab8dfa2c8062ae"
+  },
+  {
+    "name": "bioware_kaitai_formats-0.1.0.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/4f/11/f3e784ab4f30f5925c832420d4f39fddbc35e935e113bc3e98ad57eb793a/bioware_kaitai_formats-0.1.0.tar.gz",
+    "sha256": "62a34a82cee045ae28de8b89a97e1af6241e3cd974baac3ae5b9779055d391e2"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "version": "6.22.3",
+  "platform": "Windows-64bit-intel",
+  "sdist_sha256": "05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d",
+  "sources": {
+    "main.c": "e1f3cb5b4a6a4bb4682c0c55623e9d88e06e523ae1b4626171406aafa86ea5c9",
+    "pyi_dylib_python.c": "9f7e5324f09900b6246966a1b54665ba2b9f8cbb853271488c69d65e1e0f5f05",
+    "pyi_global_win32.c": "d36dd298e6d2d474cf02c1c0b5a269d8146a3eafb9d8aaf2710af7e8b6f97bfb",
+    "recipe.txt": "35af9bb05bb0b68e4401d6fd118e1ff8bf34c5fb557b05afb2ff7654bafed589",
+    "um_start.h": "146282ee97a69bd8917b3a42c7813c479044ef8b88278895e69864b3ffaaf976"
+  },
+  "normalized_sha256": "4502f7e6b507e58e5cf2f7b8ff5cb265ace4acf6b90aec928708f7382b855cdd",
+  "reference_sha256": "6e4ea745c7fea45b091065583825bad18da69f54d1c3fed60b5abc009f5fdd9e"
+}

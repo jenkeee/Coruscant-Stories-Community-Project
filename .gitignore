@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+*.pdb
+*.zip
+*.tar.gz
+*.log
+.env
+.env.*
+Mod/
+Data/
+*.dll
+*.pyd

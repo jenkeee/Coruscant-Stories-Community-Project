@@ -1,0 +1,47 @@
+Coruscant Stories Community Project | um.vision
+Windows | Setup 2.0.0-rc7+folders.1 | Game data 4
+
+Project code and assets
+-----------------------
+Mikhail Volkov's original installation engine, Setup code, build and
+verification tools, shared UM code and game library code are available
+under the MIT license. See CSCP-MIT.txt in this directory.
+
+See CREDITS.txt at the root of Player.zip for credits and the origins
+of game materials. CSCP-ASSETS.txt covers the team's own contributions
+to the artwork. Game resources and third-party components remain subject
+to their respective rights and licenses.
+
+Libraries under the GNU LGPL
+----------------------------
+Setup uses PyKotor 2.3.12, including _render2d_accel, and
+bioware-kaitai-formats 0.1.0 under the GNU Lesser General Public License,
+version 3 or, at your option, any later version. See PyKotor.txt for the
+LGPL, GPL-3.0.txt for the incorporated GPL terms and
+bioware-kaitai-formats.txt for the package notice.
+
+You may modify these libraries, rebuild Setup with compatible modified
+versions and reverse engineer the combined work to debug those changes.
+See SOURCES.txt and BUILD_EN.md in CSCP-Source.zip for corresponding
+source and rebuild instructions. The libraries are provided without
+warranty as set out in their licenses.
+
+Other components
+----------------
+See Python.txt for CPython 3.12.10 and Native.txt for the native libraries
+and Microsoft runtime terms. PyInstaller.txt contains the PyInstaller
+6.22.3 license and bootloader exception. SOURCES.txt identifies the
+modified bootloader files and the original source archive.
+
+The following files contain the applicable notices and licenses.
+
+  bsdiff4 1.4.4             bsdiff4.txt, including BSD Protection License
+  PLY 3.11                  PLY.txt
+  defusedxml 0.7.1          defusedxml.txt
+  kaitaistruct 0.11         kaitaistruct.txt
+  typing_extensions 4.16.0  typing_extensions.txt
+  colorama 0.4.6            colorama.txt
+
+Exo 2 by The Exo 2 Project Authors and Russo One by Jovanny Lemonad are
+distributed under the SIL Open Font License 1.1. See Exo2-OFL.txt and
+RussoOne-OFL.txt for the copyright notices and license texts.

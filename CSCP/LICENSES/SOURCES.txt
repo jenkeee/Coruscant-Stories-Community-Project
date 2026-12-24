@@ -1,0 +1,41 @@
+Coruscant Stories Community Project
+Source files for this version
+
+In GitHub Releases, open the release containing this Player.zip. The
+following files are provided alongside the player download at no extra
+charge. Check the release's SHA256SUMS.txt before extracting them.
+
+CSCP-Source.zip
+  Source code for Setup, the installation engine, the game library
+  opengl32.dll, the modified startup code, its verification tools and
+  the assets used to build the installer. Read BUILD_EN.md in the CSCP
+  source directory for instructions on rebuilding Setup and replacing
+  its LGPL libraries with compatible modified versions.
+
+pykotor-2.3.12.tar.gz
+  PyKotor source, including the native extension.
+  SHA-256  6d48ba6c612dc0704517c5a02559a928ffda154a453b7e9a8dab8dfa2c8062ae
+  https://files.pythonhosted.org/packages/fb/c3/d1bf25775dbfea41e10f500b2462076d154bb9ec18aca7209f8dddccc728/pykotor-2.3.12.tar.gz
+
+bioware_kaitai_formats-0.1.0.tar.gz
+  Source package for bioware-kaitai-formats.
+  SHA-256  62a34a82cee045ae28de8b89a97e1af6241e3cd974baac3ae5b9779055d391e2
+  https://files.pythonhosted.org/packages/4f/11/f3e784ab4f30f5925c832420d4f39fddbc35e935e113bc3e98ad57eb793a/bioware_kaitai_formats-0.1.0.tar.gz
+
+KSY.zip
+  Kaitai Struct schemas from OpenKotOR/bioware-kaitai-formats,
+  regenerate.py and verification instructions in README.md.
+  The MIT license for the schemas is distinct from the LGPL terms for
+  the Python package. See the files in KSY.zip.
+
+pyinstaller-6.22.3.tar.gz
+  Original PyInstaller source.
+  SHA-256  05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d
+  https://pypi.org/project/pyinstaller/6.22.3/#files
+
+  The startup directory of CSCP-Source.zip contains main.c,
+  pyi_dylib_python.c, pyi_global_win32.c and the added um_start.h.
+  On 24 December 2026, um.vision modified the Windows entry point,
+  operating system check and startup error reporting. See the build
+  instructions there and the GPL version 2 or later with bootloader
+  exception in startup/COPYING.txt and LICENSES/PyInstaller.txt.
